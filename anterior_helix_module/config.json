@@ -1,0 +1,14 @@
+{
+  "reflection_vault_path": "anterior_reflection_vault.json",
+  "seed_vault_path": "seed_vault.json",
+  "a_priori_vault_path": "a_priori_vault.json",
+  "a_posteriori_vault_path": "a_posteriori_vault.json",
+  "trace_log_file": "reasoning_traces.log",
+  "json_trace_file": "traces.json",
+  "turn_length": 10,
+  "bond_threshold": 0.4,
+  "base_reiterations": 5,
+  "conflict_reiterations": 10,
+  "json_mix_count": 4,
+  "random_seed": null
+}

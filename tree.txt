@@ -1,0 +1,27 @@
+anterior_helix_module/
+├── .dockerignore
+├── .git/
+├── .gitignore
+├── Dockerfile
+├── docker-compose.yml
+├── LICENSE
+├── README.md
+├── main.py
+├── requirements.txt
+├── tree.txt
+├── anterior_helix_module/
+│   ├── __init__.py
+│   ├── anterior_pituitary_helix.py
+│   ├── config.json
+│   ├── core_principles.py
+│   ├── ethics_trace_test.py
+│   ├── harmonizer_cb.py
+│   ├── routes.py
+│   ├── trace_logger.py
+│   └── vault_loader.py
+├── modules/
+│   └── __init__.py
+└── tests/
+    ├── __init__.py
+    ├── test_exports.py
+    └── test_logic.py

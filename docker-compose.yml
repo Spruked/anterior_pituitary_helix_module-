@@ -1,0 +1,12 @@
+
+services:
+  anterior-helix:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: anterior_helix
+    volumes:
+      - .:/app
+    working_dir: /app
+    command: ["python", "main.py"]
+    restart: unless-stopped

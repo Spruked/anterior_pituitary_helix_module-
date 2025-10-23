@@ -1,0 +1,25 @@
+# Ignore Python cache and virtual environments
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+env/
+venv/
+ENV/
+
+# Ignore Docker build artifacts
+docker-compose.override.yml
+*.log
+*.tmp
+*.bak
+*.swp
+.DS_Store
+.git
+.gitignore
+
+# Ignore Jupyter and notebook checkpoints
+.ipynb_checkpoints/
+*.ipynb
+
+# Ignore OS files
+Thumbs.db
