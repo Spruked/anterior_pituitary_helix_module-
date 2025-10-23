@@ -82,5 +82,22 @@ pip install pytest
 pytest tests/
 ```
 
+## Troubleshooting
+
+### Unwanted Folder Issue
+If the `containerized_anterior_pituitary_helix` folder keeps reappearing (VS Code glitch), run:
+```bash
+# One-time cleanup
+.\cleanup.ps1
+
+# Monitor and auto-remove (run in background)
+.\cleanup.ps1 -Monitor
+```
+
+Or manually:
+```bash
+rm -rf modules/containerized_anterior_pituitary_helix
+```
+
 ## License
 MIT License. See [LICENSE](LICENSE) for details.
