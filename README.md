@@ -47,26 +47,39 @@ anterior_helix_module/
 
 ### Running Locally
 1. Clone the repository.
-2. Install dependencies (if requirements.txt is present):
-   ```
+2. Install dependencies:
+   ```bash
    pip install -r requirements.txt
    ```
 3. Run the module:
-   ```
-   python modules/Containerized\ Anterior\ Pituitary\ Helix/main.py
+   ```bash
+   python main.py
    ```
 
 ### Running with Docker
 1. Build and run the container:
-   ```
-   cd modules/Containerized\ Anterior\ Pituitary\ Helix
+   ```bash
    docker-compose up --build
    ```
 
+### Running the API Server
+1. Start the FastAPI server:
+   ```bash
+   pip install uvicorn
+   uvicorn anterior_helix_module.routes:app --reload
+   ```
+2. Open http://localhost:8000/docs for the API documentation.
+
 ## Testing
 Run unit tests with:
+```bash
+python -m unittest discover tests
 ```
-python -m unittest discover modules/Containerized\ Anterior\ Pituitary\ Helix/modules
+
+Or with pytest:
+```bash
+pip install pytest
+pytest tests/
 ```
 
 ## License
